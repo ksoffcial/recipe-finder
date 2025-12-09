@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+* {
+  font-family: "Roboto", sans-serif;
+}
+
+.hvr:hover{
+  transform: scale(0.95);  
+}
